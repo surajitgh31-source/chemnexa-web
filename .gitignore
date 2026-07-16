@@ -1,0 +1,19 @@
+# Firebase private credentials
+firebase/serviceAccountKey.json
+config/serviceAccountKey.json
+*.firebase-adminsdk-*.json
+
+# Composer dependencies
+/vendor/
+
+# Uploaded files
+/uploads/*
+!/uploads/.gitkeep
+
+# Environment and temporary files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
